@@ -21,4 +21,4 @@ month.
 The docs are the source of truth: if a guide and this repository ever differ, follow the guide
 and tell us at hello@sendhawk.online.
 
-Moving from Resend? See [Migrate from Resend](https://sendhawk.online/docs/migrate-from-resend).
+Moving from another provider? See [Migrate from Resend](https://sendhawk.online/docs/migrate-from-resend) and [Migrate from SendGrid](https://sendhawk.online/docs/migrate-from-sendgrid).
